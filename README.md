@@ -19,8 +19,8 @@
 | Worker-classified human attention | 0.3h | 6.6h | 54.0h | 59.7h |
 | Worker/headless AI generation | 18.2h | 193.9h | 707.1h | 937.9h |
 | Additive observed work | 34.4h | 355.2h | 1,403.4h | 3,128.2h |
-| Interactive sessions | 218 | 488 | 1,172 | 1,757 |
-| Worker sessions | 252 | 898 | 4,141 | 7,045 |
+| Interactive sessions | 225 | 495 | 1,179 | 1,764 |
+| Worker sessions | 277 | 923 | 4,166 | 7,070 |
 
 _Input activity from linux-input-activity; collection status: unavailable (no-input-activity-samples)._
 
@@ -35,18 +35,18 @@ _AI session 365-day totals cover 118 days of local assistant session history (no
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-5.6-sol | 69,171 | 256.4M | 13.1M | 8,113.1M | 0 | 96.9% | 2,301 | 517.8h |
-| claude-opus-5-5 | 22,909 | 47K | 8.5M | 3,798.1M | 113.6M | 97.1% | 262 | 136.1h |
+| claude-opus-5-5 | 23,002 | 47K | 8.5M | 3,813.1M | 114.2M | 97.1% | 263 | 136.5h |
 | gpt-6.2-sol | 22,561 | 892.9M | 5.7M | 2,068.0M | 0 | 69.8% | 527 | 167.5h |
-| grok-4.6 | 14,506 | 75.4M | 4.3M | 1,524.4M | 0 | 95.3% | 307 | 114.3h |
+| grok-4.6 | 14,625 | 76.0M | 4.3M | 1,536.3M | 0 | 95.3% | 309 | 116.2h |
 | grok-4.7 | 11,830 | 69.9M | 3.1M | 1,272.4M | 0 | 94.8% | 480 | 70.1h |
-| grok-4.5 | 11,051 | 91.8M | 6.2M | 1,093.2M | 0 | 92.2% | 284 | 73.1h |
+| grok-4.5 | 11,047 | 91.7M | 6.2M | 1,093.1M | 0 | 92.3% | 282 | 73.1h |
 | claude-sonnet-5-5 | 10,654 | 6K | 1.1M | 383.4M | 20.6M | 94.9% | 177 | 35.7h |
-| claude-haiku-5-5 | 9,333 | 20K | 5.6M | 1,076.3M | 103.5M | 91.2% | 812 | 74.3h |
-| glm-5.3 | 6,773 | 28.4M | 1.6M | 740.7M | 0 | 96.3% | 174 | 35.1h |
+| claude-haiku-5-5 | 9,334 | 20K | 5.6M | 1,076.3M | 103.7M | 91.2% | 813 | 74.3h |
+| glm-5.3 | 6,788 | 28.5M | 1.6M | 741.5M | 0 | 96.3% | 175 | 35.2h |
 | claude-sonnet-5 | 2,624 | 5K | 977K | 420.0M | 8.9M | 97.9% | 22 | 9.8h |
-| gpt-6.2-sol-ultrafast | 1,658 | 65.6M | 505K | 110.0M | 0 | 62.6% | 63 | 4.8h |
+| gpt-6.2-sol-ultrafast | 2,600 | 102.8M | 767K | 196.0M | 0 | 65.6% | 89 | 8.6h |
 | qwen3-vl-30b-a3b | 1,166 | 4.8M | 80K | 37.2M | 0 | 88.4% | 21 | 6.2h |
-| gpt-6.1-sol | 570 | 3.3M | 154K | 62.3M | 0 | 94.9% | 50 | 3.3h |
+| gpt-6.1-sol | 567 | 3.2M | 154K | 62.2M | 0 | 95.0% | 47 | 3.3h |
 | qwen3vl-30b-a3b-q4-k-m | 405 | 1.2M | 201K | 6.1M | 0 | 82.8% | 56 | 1.9h |
 | qwen3-14b-q4-k-m | 346 | 1.3M | 216K | 8.3M | 0 | 86.3% | 11 | 2.5h |
 | qwen3-8b-q4-k-m | 330 | 95K | 115K | 351K | 0 | 78.7% | 5 | 0.5h |
@@ -62,9 +62,9 @@ _AI session 365-day totals cover 118 days of local assistant session history (no
 | gemini-4-argon | 2 | 49K | 966 | 47K | 0 | 48.9% | 1 | 0.0h |
 | gpt-5.6-luna | 1 | 42K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.6-terra | 1 | 42K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **186,308** | **1,494.3M** | **51.8M** | **20,739.5M** | **247.9M** | **92.3%** | **5,297** | **1,254.6h** |
+| **Total** | **187,471** | **1,532.0M** | **52.2M** | **20,853.2M** | **248.6M** | **92.1%** | **5,322** | **1,260.8h** |
 
-_22,533.7M total tokens processed. 92.3% cache hit rate._
+_22,686.2M total tokens processed. 92.1% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -72,22 +72,22 @@ _22,533.7M total tokens processed. 92.3% cache hit rate._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-5.6-sol | 117,013 | 516.3M | 26.0M | 14,146.6M | 0 | 96.5% | 2,670 | 904.3h |
 | grok-4.5 | 60,689 | 475.7M | 32.6M | 6,233.0M | 0 | 92.9% | 1,831 | 525.2h |
-| grok-4.6 | 24,287 | 168.1M | 8.0M | 2,616.1M | 0 | 94.0% | 450 | 169.4h |
-| claude-opus-5-5 | 22,909 | 47K | 8.5M | 3,798.1M | 113.6M | 97.1% | 262 | 136.1h |
+| grok-4.6 | 24,406 | 168.7M | 8.1M | 2,628.1M | 0 | 94.0% | 452 | 171.3h |
+| claude-opus-5-5 | 23,002 | 47K | 8.5M | 3,813.1M | 114.2M | 97.1% | 263 | 136.5h |
 | gpt-6.2-sol | 22,561 | 892.9M | 5.7M | 2,068.0M | 0 | 69.8% | 527 | 167.5h |
 | grok-4.7 | 18,651 | 99.0M | 4.4M | 1,907.0M | 0 | 95.1% | 715 | 101.0h |
 | claude-sonnet-5-5 | 10,654 | 6K | 1.1M | 383.4M | 20.6M | 94.9% | 177 | 35.7h |
-| claude-haiku-5-5 | 9,333 | 20K | 5.6M | 1,076.3M | 103.5M | 91.2% | 812 | 74.3h |
+| claude-haiku-5-5 | 9,334 | 20K | 5.6M | 1,076.3M | 103.7M | 91.2% | 813 | 74.3h |
 | MiniMax-M3.1-Flash | 8,596 | 15.1M | 1.8M | 1,239.3M | 0 | 98.8% | 111 | 25.5h |
 | claude-sonnet-5 | 8,071 | 16K | 5.6M | 2,081.1M | 103.2M | 95.3% | 38 | 42.0h |
-| glm-5.3 | 6,773 | 28.4M | 1.6M | 740.7M | 0 | 96.3% | 174 | 35.1h |
+| glm-5.3 | 6,788 | 28.5M | 1.6M | 741.5M | 0 | 96.3% | 175 | 35.2h |
 | gpt-6.1-sol | 5,450 | 18.1M | 1.3M | 561.2M | 0 | 96.9% | 251 | 26.6h |
 | gpt-5.6-terra | 4,486 | 32.8M | 944K | 202.2M | 0 | 86.0% | 390 | 18.1h |
 | gpt-6-astra | 4,486 | 17.6M | 1.0M | 892.6M | 0 | 98.1% | 17 | 30.7h |
 | deepseek-v4-flash | 3,430 | 12.8M | 971K | 329.9M | 0 | 96.2% | 152 | 7.2h |
 | minimax-m3.1-flash-free | 3,200 | 7.6M | 840K | 319.8M | 0 | 97.7% | 54 | 14.9h |
+| gpt-6.2-sol-ultrafast | 2,600 | 102.8M | 767K | 196.0M | 0 | 65.6% | 89 | 8.6h |
 | grok-build-0.1 | 2,571 | 5.5M | 367K | 367.1M | 0 | 98.5% | 4 | 8.8h |
-| gpt-6.2-sol-ultrafast | 1,658 | 65.6M | 505K | 110.0M | 0 | 62.6% | 63 | 4.8h |
 | gpt-6-sol | 1,212 | 6.0M | 310K | 221.6M | 0 | 97.3% | 10 | 8.6h |
 | qwen3-vl-30b-a3b | 1,166 | 4.8M | 80K | 37.2M | 0 | 88.4% | 21 | 6.2h |
 | claude-sonnet-4-6 | 741 | 37 | 60K | 5.9M | 1.3M | 82.1% | 4 | 1.5h |
@@ -115,9 +115,9 @@ _22,533.7M total tokens processed. 92.3% cache hit rate._
 | nemotron-3.5-lightning-free | 2 | 29K | 3 | 28K | 0 | 49.0% | 2 | 0.0h |
 | grok-4-5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen2.5-vl-3b-q4-k-m | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **341,325** | **2,386.0M** | **109.0M** | **39,578.2M** | **343.5M** | **93.5%** | **8,518** | **2,368.8h** |
+| **Total** | **342,495** | **2,423.8M** | **109.4M** | **39,692.0M** | **344.2M** | **93.5%** | **8,548** | **2,375.1h** |
 
-_42,416.9M total tokens processed. 93.5% cache hit rate._
+_42,569.6M total tokens processed. 93.5% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -138,7 +138,7 @@ _42,416.9M total tokens processed. 93.5% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-01 03:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-01 04:02 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

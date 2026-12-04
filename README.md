@@ -20,7 +20,7 @@
 | Worker/headless AI generation | 16.1h | 104.2h | 743.1h | 1012.0h |
 | Additive observed work | 55.2h | 328.5h | 1,539.9h | 3,383.1h |
 | Interactive sessions | 241 | 979 | 1,793 | 2,462 |
-| Worker sessions | 143 | 877 | 3,948 | 7,529 |
+| Worker sessions | 146 | 880 | 3,951 | 7,532 |
 
 _Input activity from linux-input-activity; collection status: unavailable (no-input-activity-samples)._
 
@@ -34,22 +34,22 @@ _AI session 365-day totals cover 122 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-5.6-sol | 62,168 | 232.6M | 11.6M | 7,417.6M | 0 | 97.0% | 1,869 | 488.5h |
+| gpt-5.6-sol | 62,163 | 232.5M | 11.6M | 7,417.5M | 0 | 97.0% | 1,864 | 488.5h |
 | claude-opus-5-5 | 30,314 | 63K | 11.4M | 4,953.1M | 154.9M | 97.0% | 409 | 173.4h |
 | grok-4.6 | 22,833 | 112.1M | 6.8M | 2,420.7M | 0 | 95.6% | 481 | 153.4h |
 | gpt-6.2-sol | 22,699 | 898.6M | 5.7M | 2,072.3M | 0 | 69.8% | 531 | 168.2h |
-| grok-4.5 | 12,194 | 99.9M | 6.3M | 1,125.7M | 0 | 91.8% | 381 | 68.4h |
+| grok-4.5 | 12,195 | 99.9M | 6.3M | 1,125.7M | 0 | 91.8% | 382 | 68.4h |
 | gpt-6.2-sol-ultrafast | 12,005 | 478.7M | 3.3M | 869.9M | 0 | 64.5% | 385 | 45.3h |
 | grok-4.7 | 11,840 | 70.0M | 3.1M | 1,273.3M | 0 | 94.8% | 481 | 70.1h |
 | claude-sonnet-5-5 | 10,673 | 6K | 1.1M | 385.3M | 20.6M | 94.9% | 174 | 36.0h |
-| claude-haiku-5-5 | 10,074 | 23K | 7.8M | 1,109.0M | 125.0M | 89.9% | 955 | 80.9h |
+| claude-haiku-5-5 | 10,111 | 23K | 7.8M | 1,111.8M | 125.3M | 89.9% | 957 | 81.1h |
 | glm-5.3 | 9,305 | 36.5M | 2.0M | 937.8M | 0 | 96.2% | 245 | 46.7h |
 | qwen3vl-30b-a3b-q4-k-m | 3,544 | 18.0M | 958K | 86.9M | 0 | 82.8% | 243 | 22.8h |
 | claude-sonnet-5 | 2,624 | 5K | 977K | 420.0M | 8.9M | 97.9% | 22 | 9.8h |
 | qwen3-8b-q4-k-m | 1,699 | 373K | 602K | 1.9M | 0 | 83.9% | 6 | 2.4h |
 | qwen3-vl-30b-a3b | 1,636 | 5.0M | 106K | 56.4M | 0 | 91.9% | 25 | 6.6h |
 | qwen3-14b-q4-k-m | 371 | 1.5M | 211K | 9.8M | 0 | 86.7% | 10 | 2.5h |
-| claude-fable-5-2 | 305 | 650 | 99K | 45.6M | 2.6M | 94.6% | 13 | 2.4h |
+| claude-fable-5-2 | 335 | 714 | 109K | 50.2M | 2.9M | 94.4% | 14 | 2.6h |
 | gpt-6.1-sol | 249 | 1.5M | 79K | 35.7M | 0 | 95.9% | 2 | 1.8h |
 | claude-haiku-4-5 | 164 | 920 | 24K | 19.0M | 664K | 96.6% | 3 | 0.5h |
 | qwen3-vl-30b-a3b-q4-k-m | 123 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.1h |
@@ -61,23 +61,23 @@ _AI session 365-day totals cover 122 days of local assistant session history (no
 | MiniMax-M3.1-Flash | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.6-luna | 1 | 42K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.6-terra | 1 | 42K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **214,891** | **1,957.9M** | **62.6M** | **23,242.1M** | **312.8M** | **91.1%** | **5,861** | **1,380.1h** |
+| **Total** | **214,954** | **1,957.9M** | **62.7M** | **23,249.4M** | **313.5M** | **91.1%** | **5,859** | **1,380.4h** |
 
-_25,575.5M total tokens processed. 91.1% cache hit rate._
+_25,583.5M total tokens processed. 91.1% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-5.6-sol | 117,013 | 516.3M | 26.0M | 14,146.6M | 0 | 96.5% | 2,670 | 904.3h |
-| grok-4.5 | 65,359 | 504.6M | 34.5M | 6,595.5M | 0 | 92.9% | 2,024 | 545.3h |
+| grok-4.5 | 65,360 | 504.6M | 34.5M | 6,595.5M | 0 | 92.9% | 2,025 | 545.3h |
 | grok-4.6 | 32,762 | 205.7M | 10.6M | 3,527.5M | 0 | 94.5% | 627 | 209.0h |
 | claude-opus-5-5 | 30,314 | 63K | 11.4M | 4,953.1M | 154.9M | 97.0% | 409 | 173.4h |
 | gpt-6.2-sol | 22,699 | 898.6M | 5.7M | 2,072.3M | 0 | 69.8% | 531 | 168.2h |
 | grok-4.7 | 18,661 | 99.1M | 4.4M | 1,907.9M | 0 | 95.1% | 716 | 101.0h |
 | gpt-6.2-sol-ultrafast | 12,005 | 478.7M | 3.3M | 869.9M | 0 | 64.5% | 385 | 45.3h |
 | claude-sonnet-5-5 | 10,677 | 6K | 1.1M | 385.3M | 20.6M | 94.9% | 178 | 36.0h |
-| claude-haiku-5-5 | 10,074 | 23K | 7.8M | 1,109.0M | 125.0M | 89.9% | 955 | 80.9h |
+| claude-haiku-5-5 | 10,111 | 23K | 7.8M | 1,111.8M | 125.3M | 89.9% | 957 | 81.1h |
 | glm-5.3 | 9,305 | 36.5M | 2.0M | 937.8M | 0 | 96.2% | 245 | 46.7h |
 | MiniMax-M3.1-Flash | 8,596 | 15.1M | 1.8M | 1,239.3M | 0 | 98.8% | 111 | 25.5h |
 | claude-sonnet-5 | 8,071 | 16K | 5.6M | 2,081.1M | 103.2M | 95.3% | 38 | 42.0h |
@@ -95,7 +95,7 @@ _25,575.5M total tokens processed. 91.1% cache hit rate._
 | deepseek-v4-pro | 689 | 2.2M | 173K | 95.8M | 0 | 97.7% | 9 | 3.0h |
 | gpt-5.6-luna | 504 | 4.8M | 177K | 37.1M | 0 | 88.5% | 82 | 7.3h |
 | qwen3-14b-q4-k-m | 480 | 1.9M | 293K | 11.3M | 0 | 85.1% | 26 | 8.5h |
-| claude-fable-5-2 | 305 | 650 | 99K | 45.6M | 2.6M | 94.6% | 13 | 2.4h |
+| claude-fable-5-2 | 335 | 714 | 109K | 50.2M | 2.9M | 94.4% | 14 | 2.6h |
 | MiniMax-M3 | 195 | 377K | 21K | 22.3M | 0 | 98.3% | 5 | 0.6h |
 | grok-4.3 | 173 | 4.1M | 47K | 20.9M | 0 | 83.6% | 14 | 0.5h |
 | claude-haiku-4-5 | 164 | 920 | 24K | 19.0M | 664K | 96.6% | 3 | 0.5h |
@@ -114,9 +114,9 @@ _25,575.5M total tokens processed. 91.1% cache hit rate._
 | nemotron-3.5-lightning-free | 2 | 29K | 3 | 28K | 0 | 49.0% | 2 | 0.0h |
 | grok-4-5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen2.5-vl-3b-q4-k-m | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **380,951** | **2,897.1M** | **123.3M** | **43,148.9M** | **408.4M** | **92.9%** | **9,661** | **2,550.8h** |
+| **Total** | **381,019** | **2,897.1M** | **123.4M** | **43,156.2M** | **409.1M** | **92.9%** | **9,664** | **2,551.2h** |
 
-_46,577.8M total tokens processed. 92.9% cache hit rate._
+_46,585.9M total tokens processed. 92.9% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -137,7 +137,7 @@ _46,577.8M total tokens processed. 92.9% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-04 12:02 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-04 13:02 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

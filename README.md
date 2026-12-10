@@ -20,7 +20,7 @@
 | Worker/headless AI generation | 1.7h | 36.6h | 718.1h | 1032.6h |
 | Additive observed work | 39.8h | 284.9h | 1,603.9h | 3,612.7h |
 | Interactive sessions | 151 | 1,129 | 2,526 | 3,346 |
-| Worker sessions | 56 | 728 | 3,642 | 8,113 |
+| Worker sessions | 57 | 729 | 3,643 | 8,114 |
 
 _Input activity from linux-input-activity; collection status: unavailable (no-input-activity-samples)._
 
@@ -34,14 +34,14 @@ _AI session 365-day totals cover 128 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 59,153 | 122K | 23.8M | 9,289.1M | 282.0M | 97.1% | 906 | 283.5h |
+| claude-opus-5-5 | 59,153 | 122K | 23.8M | 9,289.1M | 282.1M | 97.1% | 906 | 283.5h |
 | gpt-5.6-sol | 51,376 | 183.5M | 9.2M | 6,278.9M | 0 | 97.2% | 1,056 | 427.0h |
 | grok-4.6 | 25,154 | 120.1M | 7.2M | 2,730.0M | 0 | 95.8% | 525 | 146.0h |
 | gpt-6.2-sol | 22,699 | 898.6M | 5.7M | 2,072.3M | 0 | 69.8% | 531 | 168.2h |
 | gpt-6.2-sol-ultrafast | 13,607 | 540.5M | 3.8M | 958.8M | 0 | 63.9% | 442 | 49.5h |
-| claude-sonnet-5-5 | 12,823 | 24K | 4.2M | 1,360.3M | 74.4M | 94.8% | 594 | 58.2h |
+| claude-sonnet-5-5 | 11,981 | 24K | 4.2M | 1,360.3M | 74.4M | 94.8% | 594 | 57.3h |
 | grok-4.7 | 11,211 | 66.6M | 2.9M | 1,210.3M | 0 | 94.8% | 461 | 66.4h |
-| claude-haiku-5-5 | 10,266 | 24K | 10.4M | 1,096.3M | 145.3M | 88.3% | 1,147 | 88.4h |
+| claude-haiku-5-5 | 10,265 | 24K | 10.4M | 1,096.3M | 145.3M | 88.3% | 1,146 | 88.4h |
 | grok-4.5 | 10,062 | 75.0M | 4.6M | 910.6M | 0 | 92.4% | 348 | 52.8h |
 | glm-5.3 | 9,756 | 38.1M | 2.1M | 972.4M | 0 | 96.2% | 262 | 48.5h |
 | qwen3vl-30b-a3b-q4-k-m | 6,814 | 23.5M | 1.3M | 199.1M | 0 | 89.4% | 317 | 26.7h |
@@ -64,7 +64,7 @@ _AI session 365-day totals cover 128 days of local assistant session history (no
 | gemini-4-argon | 2 | 49K | 966 | 47K | 0 | 48.9% | 1 | 0.0h |
 | gpt-5.6-luna | 1 | 42K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.6-terra | 1 | 42K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **244,384** | **2,095.1M** | **78.4M** | **27,798.2M** | **514.7M** | **91.4%** | **6,297** | **1,456.0h** |
+| **Total** | **243,541** | **2,095.1M** | **78.4M** | **27,798.2M** | **514.7M** | **91.4%** | **6,296** | **1,455.1h** |
 
 _30,486.6M total tokens processed. 91.4% cache hit rate._
 
@@ -74,7 +74,7 @@ _30,486.6M total tokens processed. 91.4% cache hit rate._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-5.6-sol | 117,013 | 516.3M | 26.0M | 14,146.6M | 0 | 96.5% | 2,670 | 904.3h |
 | grok-4.5 | 66,859 | 514.2M | 35.5M | 6,715.8M | 0 | 92.9% | 2,086 | 551.8h |
-| claude-opus-5-5 | 59,298 | 123K | 23.8M | 9,306.6M | 282.7M | 97.1% | 922 | 283.9h |
+| claude-opus-5-5 | 59,299 | 123K | 23.8M | 9,306.6M | 282.7M | 97.0% | 923 | 283.9h |
 | grok-4.6 | 38,174 | 228.8M | 12.2M | 4,174.4M | 0 | 94.8% | 701 | 237.8h |
 | gpt-6.2-sol | 22,699 | 898.6M | 5.7M | 2,072.3M | 0 | 69.8% | 531 | 168.2h |
 | claude-sonnet-5-5 | 19,019 | 24K | 4.2M | 1,360.3M | 74.5M | 94.8% | 628 | 65.1h |
@@ -122,7 +122,7 @@ _30,486.6M total tokens processed. 91.4% cache hit rate._
 | nemotron-3.5-lightning-free | 2 | 29K | 3 | 28K | 0 | 49.0% | 2 | 0.0h |
 | grok-4-5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen2.5-vl-3b-q4-k-m | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **435,350** | **3,137.5M** | **145.7M** | **49,621.4M** | **612.3M** | **93%** | **11,123** | **2,759.4h** |
+| **Total** | **435,351** | **3,137.5M** | **145.7M** | **49,621.4M** | **612.3M** | **93%** | **11,124** | **2,759.4h** |
 
 _53,517.0M total tokens processed. 93% cache hit rate._
 <!-- STATS-END -->
@@ -145,7 +145,7 @@ _53,517.0M total tokens processed. 93% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-10 12:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-10 13:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

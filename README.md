@@ -44,7 +44,7 @@ _Assistant session sources: Claude Code, OpenCode, OpenCode 2._
 | grok-4.5 | 15,649 | 96.3M | 6.5M | 1,290.1M | 0 | 93.0% | 652 | 93.6h |
 | gpt-6.2-sol-ultrafast | 13,607 | 540.5M | 3.8M | 958.8M | 0 | 63.9% | 442 | 49.5h |
 | glm-5.3 | 13,457 | 48.2M | 3.1M | 1,385.1M | 0 | 96.6% | 357 | 72.9h |
-| grok-4.7 | 10,131 | 56.9M | 2.5M | 1,108.7M | 0 | 95.1% | 374 | 58.9h |
+| grok-4.7 | 10,123 | 56.8M | 2.5M | 1,108.3M | 0 | 95.1% | 372 | 58.6h |
 | qwen3vl-30b-a3b-q4-k-m | 8,549 | 26.0M | 1.7M | 229.2M | 0 | 89.8% | 515 | 28.0h |
 | deepseek-flash | 6,502 | 12.3M | 1.5M | 672.6M | 0 | 98.2% | 147 | 36.9h |
 | claude-haiku-5-5 | 5,300 | 14K | 11.0M | 356.6M | 105.7M | 77.1% | 738 | 43.7h |
@@ -68,9 +68,9 @@ _Assistant session sources: Claude Code, OpenCode, OpenCode 2._
 | gpt-5.6-luna | 1 | 42K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.6-terra | 1 | 42K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen3-14b-q4-k-m-nothink | 1 | 20K | 17 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **277,807** | **2,130.6M** | **97.7M** | **30,221.6M** | **585.5M** | **91.8%** | **7,578** | **1,653.7h** |
+| **Total** | **277,799** | **2,130.5M** | **97.7M** | **30,221.1M** | **585.5M** | **91.8%** | **7,576** | **1,653.4h** |
 
-_33,035.5M total tokens processed. 91.8% cache hit rate._
+_33,034.9M total tokens processed. 91.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -136,10 +136,10 @@ _63,448.6M total tokens processed. 93.4% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 259,773 | 30,307.3M | 497,987 | 59,470.7M | 13,640 |
+| OpenCode | 259,765 | 30,306.8M | 497,987 | 59,470.7M | 13,640 |
 | OpenCode 2 | 18,034 | 2,728.1M | 25,514 | 3,975.0M | 281 |
 | Claude Code | 0 | 0 | 33 | 2.9M | 5 |
-| **Total** | **277,807** | **33,035.5M** | **523,534** | **63,448.6M** | **13,926** |
+| **Total** | **277,799** | **33,034.9M** | **523,534** | **63,448.6M** | **13,926** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -159,7 +159,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-19 10:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-19 11:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

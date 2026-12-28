@@ -38,17 +38,17 @@ _Assistant session sources: Claude Code, OpenCode, OpenCode 2._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-6 | 15,589 | 260K | 20.2M | 1,911.6M | 226.5M | 89.4% | 838 | 330.4h |
 | claude-sonnet-5-6 | 14,514 | 155K | 11.5M | 1,579.4M | 114.9M | 93.2% | 844 | 114.8h |
-| grok-4.6 | 11,402 | 71.2M | 4.4M | 895.2M | 0 | 92.6% | 501 | 52.3h |
-| claude-sonnet-5-5 | 7,549 | 32K | 4.1M | 720.5M | 32.2M | 95.7% | 253 | 38.7h |
+| grok-4.6 | 11,370 | 71.0M | 4.3M | 893.1M | 0 | 92.6% | 499 | 52.2h |
+| claude-sonnet-5-5 | 7,536 | 32K | 4.1M | 719.6M | 32.0M | 95.7% | 252 | 38.4h |
 | grok-4.5 | 2,221 | 14.7M | 1.7M | 153.6M | 0 | 91.2% | 129 | 7.9h |
-| claude-opus-5-5 | 2,114 | 23K | 1.2M | 218.9M | 14.7M | 93.7% | 65 | 9.5h |
+| claude-opus-5-5 | 2,112 | 23K | 1.2M | 218.8M | 14.7M | 93.7% | 64 | 9.5h |
 | claude-fable-5-2 | 189 | 394 | 155K | 27.4M | 1.3M | 95.3% | 8 | 0.5h |
 | grok-4.7 | 97 | 1.3M | 7K | 170K | 0 | 11.0% | 97 | 7.3h |
 | qwen3vl-30b-a3b-q4-k-m | 44 | 51K | 49K | 1.3M | 0 | 96.3% | 3 | 0.1h |
 | glm-5.3 | 13 | 91K | 30 | 98K | 0 | 51.9% | 13 | 0.0h |
-| **Total** | **53,732** | **88.0M** | **43.5M** | **5,508.4M** | **389.7M** | **92%** | **2,750** | **561.5h** |
+| **Total** | **53,685** | **87.8M** | **43.5M** | **5,505.3M** | **389.6M** | **92%** | **2,746** | **561.2h** |
 
-_6,029.8M total tokens processed. 92% cache hit rate._
+_6,026.3M total tokens processed. 92% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
@@ -180,7 +180,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-28 07:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-28 08:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

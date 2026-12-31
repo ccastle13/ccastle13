@@ -1,10 +1,10 @@
 {
   "schema": "aidevops.total-contributions/v1",
   "user": "ccastle13",
-  "updated": "2026-12-30",
-  "through": "2026-12-29",
+  "updated": "2026-12-31",
+  "through": "2026-12-30",
   "metric": "GitHub contributionCalendar.totalContributions",
-  "total": 1658,
+  "total": 1682,
   "months": [
     {
       "month": "2017-11",
@@ -553,8 +553,8 @@
     },
     {
       "month": "2026-12",
-      "total": 723,
-      "cumulative": 1658
+      "total": 747,
+      "cumulative": 1682
     }
   ]
 }
